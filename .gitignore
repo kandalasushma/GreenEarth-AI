@@ -1,0 +1,8 @@
+.venv/
+.venv311/
+node_modules/
+**/node_modules/
+__pycache__/
+.env
+uploads/*
+ai/dataset/
